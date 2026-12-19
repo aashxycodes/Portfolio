@@ -31,17 +31,17 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Aashay Kashyap" }],
   openGraph: {
-    title: "Aashay Kashyap Professional Coder & Developer",
+    title: "Aashay Kashyap a Coder & Developer",
     description:
       "I build modern applications, creative tools, and digital experiences using code.",
-    url: "https://aashaykashyap.dev",
+    url: "https://aashxy.cyou",
     siteName: "Aashay Kashyap",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aashay Kashyap Professional Coder & Developer",
+    title: "Aashay Kashyap a Coder & Developer",
     description:
       "I build modern applications, creative tools, and digital experiences using code.",
   },

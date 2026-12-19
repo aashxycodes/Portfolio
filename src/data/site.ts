@@ -12,7 +12,7 @@ export const siteConfig = {
   url: "zhttps://www.aashxy.cyou/", // Replace with your domain
   email: "kashyap.aashay123@gmail.com", // Replace with your email
   socials: {
-    github: "https://github.com/C0DE4AASHAY",
+    github: "https://github.com/aashxycodes",
     linkedin: "https://www.linkedin.com/in/aashxy/",
     discord: "https://discord.gg/gYaHH57SsK", // Replace with your Discord profile or server
     instagram: "https://instagram.com/aashay_kashyap", // Replace with your Instagram profile
@@ -86,7 +86,7 @@ export const projects: Project[] = [
     longDescription:
       "This is a Attendance System which keep tracking of the attendance of the students. using QR Code scanning. and generate reports",
     technologies: ["Typescript", "CSS", "JavaScript"],
-    github: "https://github.com/C0DE4AASHAY/attendance", // Replace
+    github: "https://github.com/aashxycodes/attendance", // Replace
     live: "https://attendance-eosin-mu-88.vercel.app", // Replace
     image: "/projects/devflow.png",
     featured: true,
@@ -99,7 +99,7 @@ export const projects: Project[] = [
     longDescription:
       "Designed for pair programming sessions with integrated terminal and Git support.",
     technologies: ["Batchfile", "PowerShell", "Python"],
-    github: "https://github.com/C0DE4AASHAY/Brightness-controller", // Replace
+    github: "https://github.com/aashxycodes/Brightness-controller", // Replace
     live: "", // Replace
     image: "/projects/codeforge.png",
     featured: true,
